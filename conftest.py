@@ -38,11 +38,4 @@ def pytest_runtest_makereport(item, call):
 
             driver.save_screenshot(screenshot_path)
 
-            print(f"\nScreenshot saved: {screenshot_path}")
-def test_screenshot_demo(driver):
-
-    home_page = HomePage(driver)
-
-    home_page.open()
-
-    assert "THIS SHOULD FAIL" in home_page.get_page_title()            
+            print(f"\nScreenshot saved: {screenshot_path}")          
